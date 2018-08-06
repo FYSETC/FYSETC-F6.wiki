@@ -4,8 +4,8 @@ The FYSETC F6 board is a feature rich all-in-one electronics solution for 3D pri
 
 ## 2. Features
 
-* Compact size: 127.35mm x 92mm
-* fully integrated all in one solution:
+- Compact size: 127.35mm x 92mm
+- fully integrated all in one solution:
   - Arduino 2560-R3 compatible (works with Sprinter, Repetier-Firmware, Marlin out of the box)
   - CH340 for high speed USB serial connection 
 - UNIVERSAL POWER:
